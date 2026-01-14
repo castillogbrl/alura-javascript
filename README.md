@@ -1,1 +1,1 @@
-# alura-javascript
+# javascript-aprendendo-programar
